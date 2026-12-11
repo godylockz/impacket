@@ -9,7 +9,7 @@ Upstream is slow to merge. This tree starts from `fortra/impacket` master and ca
 
 This fork is maintained for Exegol. Do not open feature PRs against Fortra here; open them upstream and they can be pulled on the next fork refresh.
 
-Base: [`691fc183`](https://github.com/fortra/impacket/commit/691fc183) (non-ASCII ccache principal encoding, fortra/impacket#2377).
+Base: [`ae0c07c0`](https://github.com/fortra/impacket/commit/ae0c07c0) (winregistry read-only open flags, fortra/impacket#2308).
 
 Portable builds
 ---------------
@@ -50,6 +50,7 @@ Links go to the original Fortra PRs.
 * [fortra/impacket#1994](https://github.com/fortra/impacket/pull/1994) `adidns.py` + `impacket/dnsp.py`
 * [fortra/impacket#2033](https://github.com/fortra/impacket/pull/2033) `winrmexec.py` + `impacket/winrm.py`
 * [fortra/impacket#2361](https://github.com/fortra/impacket/pull/2361) `ipp_coerce.py` + MS-RPRN opnum 88
+* [fortra/impacket#2409](https://github.com/fortra/impacket/pull/2409) `GetFGPP.py` enumerate FGPP/PSO affected principals
 
 ### ntlmrelayx / LDAP attacks
 
@@ -74,6 +75,9 @@ Links go to the original Fortra PRs.
 * [fortra/impacket#2303](https://github.com/fortra/impacket/pull/2303) Stop hanging on a silent KDC
 * [fortra/impacket#2316](https://github.com/fortra/impacket/pull/2316) Pad empty AES GSS wrap
 * [fortra/impacket#2335](https://github.com/fortra/impacket/pull/2335) Kerberos AES PBKDF2 C implementation
+* [fortra/impacket#2414](https://github.com/fortra/impacket/pull/2414) GetNPUsers offers AES + RC4, AS-REP roasting on AES-only domains
+* [fortra/impacket#2401](https://github.com/fortra/impacket/pull/2401) getTGT/getST `-session-etype` to force the session key enctype
+* [fortra/impacket#2398](https://github.com/fortra/impacket/pull/2398) Complete Kerberos authorization-data type constants
 * [fortra/impacket#2086](https://github.com/fortra/impacket/pull/2086) Ticket files chmod 600
 * [fortra/impacket#2348](https://github.com/fortra/impacket/pull/2348) Missing Kerberos etype names
 * [fortra/impacket#2244](https://github.com/fortra/impacket/pull/2244) MSSQL named-pipe Kerberos ticket selection
@@ -86,6 +90,8 @@ Links go to the original Fortra PRs.
 * [fortra/impacket#2280](https://github.com/fortra/impacket/pull/2280) SMB share type reporting
 * [fortra/impacket#2342](https://github.com/fortra/impacket/pull/2342) smbserver: open existing dirs read-only
 * [fortra/impacket#2330](https://github.com/fortra/impacket/pull/2330) Move `WIN_VERSIONS` to smb3structs
+* [fortra/impacket#2306](https://github.com/fortra/impacket/pull/2306) Truncate AES-256 mutual-auth SMB session key to 16 bytes
+* [fortra/impacket#2393](https://github.com/fortra/impacket/pull/2393) Stop SMB2 directory queries escaping the configured share
 * [fortra/impacket#2341](https://github.com/fortra/impacket/pull/2341) DCERPC transports raise `DCERPCException`
 * [fortra/impacket#2296](https://github.com/fortra/impacket/pull/2296) WMI Next() last batch + ExecMethod errors
 * [fortra/impacket#2272](https://github.com/fortra/impacket/pull/2272) WMI kwargs-style method calls
@@ -104,6 +110,8 @@ Links go to the original Fortra PRs.
 * [fortra/impacket#2362](https://github.com/fortra/impacket/pull/2362) ESE fixed-column null bitmap
 * [fortra/impacket#2358](https://github.com/fortra/impacket/pull/2358) LDAP filter `\XX` escapes as octets
 * [fortra/impacket#2356](https://github.com/fortra/impacket/pull/2356) setup.py version string vs git signature output
+* [fortra/impacket#2390](https://github.com/fortra/impacket/pull/2390) Report a malformed `-hashes` value instead of a traceback
+* [fortra/impacket#2396](https://github.com/fortra/impacket/pull/2396) dns: reject compression pointers into the DNS header
 
 Upstream Impacket
 =================
